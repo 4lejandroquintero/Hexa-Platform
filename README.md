@@ -54,15 +54,23 @@ Servicios:
 2. Crear pedido (usa al usuario vía Feign): `POST http://localhost:8082/api/orders` con `{"userId":"<uuid-del-paso-1>","productCode":"SKU-1","amount":19.99}`.
 3. Listar pedidos: `GET http://localhost:8082/api/orders`.
 
-## GitHub (remoto ya configurado)
+## GitHub
 
 Repositorio: **Hexa-Platform** (`4lejandroquintero/Hexa-Platform`).
 
+Si **SSH aún no está autorizado** en tu cuenta, usa **HTTPS** y un **Personal Access Token** (GitHub → *Settings* → *Developer settings* → *Personal access tokens*; scope `repo` en tokens clásicos).
+
 ```bash
 cd C:\hexa-microservices-platform
-git branch -M main
-git remote add origin git@github.com:4lejandroquintero/Hexa-Platform.git
+git remote set-url origin https://github.com/4lejandroquintero/Hexa-Platform.git
 git push -u origin main
 ```
 
-Si el remoto `origin` ya existe, usa `git remote set-url origin git@github.com:4lejandroquintero/Hexa-Platform.git`.
+Usuario: tu usuario de GitHub. Contraseña: **el token** (no la contraseña web).
+
+Cuando SSH ya funcione (`ssh -T git@github.com`):
+
+```bash
+git remote set-url origin git@github.com:4lejandroquintero/Hexa-Platform.git
+git push -u origin main
+```
