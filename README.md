@@ -54,16 +54,15 @@ Servicios:
 2. Crear pedido (usa al usuario vía Feign): `POST http://localhost:8082/api/orders` con `{"userId":"<uuid-del-paso-1>","productCode":"SKU-1","amount":19.99}`.
 3. Listar pedidos: `GET http://localhost:8082/api/orders`.
 
-## Subir a GitHub
+## GitHub (remoto ya configurado)
+
+Repositorio: **Hexa-Platform** (`4lejandroquintero/Hexa-Platform`).
 
 ```bash
 cd C:\hexa-microservices-platform
-git init
-git add .
-git commit -m "Initial commit: microservicios hexagonales Spring Boot"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
+git remote add origin git@github.com:4lejandroquintero/Hexa-Platform.git
 git push -u origin main
 ```
 
-Sustituye la URL del remoto por la de tu repositorio.
+Si el remoto `origin` ya existe, usa `git remote set-url origin git@github.com:4lejandroquintero/Hexa-Platform.git`.
